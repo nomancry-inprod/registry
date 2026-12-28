@@ -2,9 +2,9 @@
   <img src="assets/brand/banner.jpg" width="100%" alt="Registry banner">
 </p>
 
-# Isurus Package Registry
+# NC Package Registry
 
-The central, Git-backed index for Isurus packages. The registry is an index, not
+The central, Git-backed index for NC packages. The registry is an index, not
 a package store: package sources stay in their own Git repositories and every
 published record pins an exact commit and content checksum.
 
@@ -38,7 +38,7 @@ New records MUST use `schema = 2`.
 | `[dependencies]` | Map of dependency alias to SemVer requirement range; alias must equal the dependency package name |
 | `[signature]` | ML-DSA-65 signature over the record body (required for schema 2) |
 
-The `checksum` covers the deterministic source tree used by `isurus lock` (sorted
+The `checksum` covers the deterministic source tree used by `nc lock` (sorted
 relative paths and file bytes, excluding `.git` and any symlinks). Registry
 trees must not contain symlinks or entry paths that escape the package root.
 
@@ -64,7 +64,7 @@ Keys live in `~/.isr/keys/mldsa65.key` by default (override with
 `ISURUS_SIGNING_KEY` or `--key`). Generate one with:
 
 ```sh
-isurus keygen
+nc keygen
 ```
 
 ## Publishing
@@ -73,17 +73,17 @@ Publishing happens through a pull request against this repository:
 
 ```sh
 # In a clean checkout of the package repository (root == repository root):
-isurus publish --registry ../registry --entry lib.isr
+nc publish --registry ../registry --entry lib.isr
 # commit the new packages/<name>/<version>.toml and open a pull request
 ```
 
-`isurus publish` refuses to overwrite an existing record, signs the record with
+`nc publish` refuses to overwrite an existing record, signs the record with
 ML-DSA-65, and verifies the signature before writing it. CI validates the
 schema, name/version consistency, 40-hex `rev`, the checksum against the pinned
 commit, and every signature with:
 
 ```sh
-isurus registry verify --registry . --require-signature --check-sources
+nc registry verify --registry . --require-signature --check-sources
 ```
 
 ## Immutability and yanking
@@ -100,12 +100,12 @@ For offline development, fixtures, and CI, a registry can also be a local
 directory containing the same `packages/<name>/<version>.toml` tree. A
 dependency may point at a local directory registry explicitly, or tools may be
 configured to use one as the active registry via `ISURUS_REGISTRY`. Resolution,
-fetch, and offline `isurus fetch`/`isurus lock --check` verify every tree against
+fetch, and offline `nc fetch`/`nc lock --check` verify every tree against
 both the index record checksum and the lockfile checksum before acceptance.
 
 ## Packages (39 distinct packages / 41 immutable records)
 
-### Ecosystem & Application Packages (`benthica/*`)
+### Ecosystem & Application Packages (`nomancry-inprod/*`)
 
 - `amber` `0.2.0` — deterministic time-travel replay & tamper-evident BLAKE2b-256 / ML-DSA-65 audit ledger engine.
 - `glassbox` `1.0.0` — single-binary AI agent & MCP capability firewall with honey deception.
