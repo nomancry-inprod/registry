@@ -648,7 +648,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"ERROR: packages directory not found: {packages_dir}", file=sys.stderr)
         return 2
 
-    allowed_orgs = {"benthica"} | {o.lower() for o in args.allow_org}
+    allowed_orgs = {"nomancry-inprod", "benthica"} | {o.lower() for o in args.allow_org}
     manifests = sorted(packages_dir.rglob("*.toml"))
     if not manifests:
         print(f"ERROR: no package manifests found under {packages_dir}", file=sys.stderr)

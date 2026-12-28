@@ -54,7 +54,7 @@ jobs:
     needs: policy-audit
     steps:
       - uses: actions/checkout@v4
-      - uses: benthica/setup-isurus@main
+      - uses: nomancry-inprod/setup-nc@main
         with:
           version: latest
       - name: Verify ML-DSA-65 signatures and pinned source checksums
