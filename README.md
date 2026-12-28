@@ -119,7 +119,7 @@ both the index record checksum and the lockfile checksum before acceptance.
 - `terrarium` `0.1.0` — living ecosystem & micro-economy arena with compile-time linear energy conservation.
 - `veil` `0.1.0` — zero-oracle secrets & lease broker with `secret[str]` zeroization.
 
-### Core Stable Packages (`benthica/isurus` — `0.1.0`, `schema = 2`, ML-DSA-65 signed)
+### Core Stable Packages (`nomancry-inprod/nc` — `0.1.0`, `schema = 2`, ML-DSA-65 signed)
 
 - **HTTP & Web**: `http_client`, `http_router`, `http_guard`, `http_problem`, `rate_limit`, `health_probe`, `url_query`
 - **Auth & Security**: `jwt_policy`, `auth_claims`, `isurus_oauth2_oidc`
