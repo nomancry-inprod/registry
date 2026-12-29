@@ -1,10 +1,10 @@
-# AGENTS.md — `nomancry-inprod/registry`
+# AGENTS.md: `nomancry-inprod/registry`
 
 Instructions for AI coding agents and automated contributors working in this repository.
 
 ## 1. Repository Purpose & Invariants
 
-`nomancry-inprod/registry` is the central, Git-backed index for **NC** packages. It stores **index records only** — package source trees remain in their own Git repositories.
+`nomancry-inprod/registry` is the central, Git-backed index for **NC** packages. It stores **index records only**. Package source trees remain in their own Git repositories.
 
 **Non-negotiable invariants:**
 - **Immutability:** Published `packages/<name>/<version>.toml` records MUST never be modified (`M`), deleted (`D`), renamed (`R`), or have their file type changed (`T`). CI enforces this in `.github/workflows/validate.yml` (`policy-audit`). Ship a new SemVer version instead.
@@ -19,14 +19,14 @@ Instructions for AI coding agents and automated contributors working in this rep
   - `rev`: full 40-character lowercase hexadecimal commit SHA.
   - `entry`: safe relative path (no leading `/`, no `\`, no `:`, no `..`).
   - `checksum`: `sha256:<64 lowercase hex>` covering the deterministic source tree (excluding `.git` and symlinks).
-- **Explicit capability surface:** Declare `capabilities` / `[capabilities] uses` (or `pure = true` / `[]`). Bare/unscoped `FFI` is forbidden — use scoped `FFI("<library>")`.
-- **Current inventory (baseline at `284c2b9`):** 41 distinct packages / 45 immutable `.toml` records.
+- **Explicit capability surface:** Declare `capabilities` / `[capabilities] uses` (or `pure = true` / `[]`). Bare/unscoped `FFI` is forbidden, use scoped `FFI("<library>")`.
+- **Current inventory (baseline at `284c2b9`):** 41 distinct packages / 50 immutable `.toml` records.
 
 ## 2. Repository Map
 
 | Path | Purpose |
 | --- | --- |
-| `packages/<name>/<version>.toml` | Immutable, ML-DSA-65 signed package index records (41 packages, 45 records) |
+| `packages/<name>/<version>.toml` | Immutable, ML-DSA-65 signed package index records (41 packages, 50 records) |
 | `scripts/verify_registry.py` | Zero-dependency Python 3.11+ policy & provenance validator (`--warn-missing-provenance` / `--strict` / `--json`) |
 | `tests/test_verify_registry.py` | Stdlib `unittest` suite for `scripts/verify_registry.py` |
 | `.github/workflows/validate.yml` | CI pipeline: immutability gate, Python policy audit, unit tests, and `nc` cryptographic/source verification |

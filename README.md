@@ -95,21 +95,21 @@ See [`PROVENANCE.md`](PROVENANCE.md) for the full zero-supply-chain-attack polic
 
 For offline development, fixtures, and CI, a registry can also be a local directory containing the same `packages/<name>/<version>.toml` tree. A dependency may point at a local directory registry explicitly, or tools may be configured to use one as the active registry via `NC_REGISTRY`. Resolution, fetch, and offline `nc fetch`/`nc lock --check` verify every tree against both the index record checksum and the lockfile checksum before acceptance.
 
-## Packages (41 distinct packages / 45 immutable records)
+## Packages (41 distinct packages / 50 immutable records)
 
-### Ecosystem & Application Packages (`nomancry-inprod/*` — 9 packages / 13 records)
+### Ecosystem & Application Packages (`nomancry-inprod/*`, 9 packages / 13 records)
 
-- `amber` `0.2.0` — deterministic time-travel replay & tamper-evident BLAKE2b-256 / ML-DSA-65 audit ledger engine.
-- `conduit` `0.3.0` (`0.2.0` retained) — zero-panic, capability-bounded, linear-lease durable message broker, job queue & cron scheduler (Work Queues + DLQ + Pub/Sub Streams + Consumer Groups + Cron + BLAKE2b Merkle WAL + HTTP/1.1 Server + Prometheus `/metrics`) in pure NC (`.nc`). Entry: `src/main.nc`.
-- `glassbox` `1.0.0` — single-binary AI agent & MCP capability firewall with honey deception.
-- `mycelium` `0.1.0` — zero-trust capability-market AI agent swarm with linear `TaskToken` handoffs.
-- `shoal` `0.3.0` (legacy `0.2.0` retained) — deterministic linear/XOR/edge MLP models, training, and ML-DSA-65 checkpoint signing helpers.
-- `sonar` `0.3.0` (legacy `0.2.0` retained) — PQC-sealed Swimmer dialect: pulse encoding/decoding, the acoustic ratchet, and X-Wing/ML-DSA-65 channels.
-- `strata` `0.7.0` (`0.4.0` retained) — zero-panic, capability-bounded, linear-transaction multi-model database engine (KV/TTL + JSON Tables + Vector Search + MVCC Time-Travel + BLAKE2b Merkle WAL + HTTP/1.1 Server) in pure NC (`.nc`). Entry: `src/main.nc`.
-- `terrarium` `0.1.0` — living ecosystem & micro-economy arena with compile-time linear energy conservation.
-- `veil` `0.1.0` — zero-oracle secrets & lease broker with `secret[str]` zeroization.
+- `amber` `0.2.0`: deterministic time-travel replay & tamper-evident BLAKE2b-256 / ML-DSA-65 audit ledger engine.
+- `conduit` `0.3.0` (`0.2.0` retained), zero-panic, capability-bounded, linear-lease durable message broker, job queue & cron scheduler (Work Queues + DLQ + Pub/Sub Streams + Consumer Groups + Cron + BLAKE2b Merkle WAL + HTTP/1.1 Server + Prometheus `/metrics`) in pure NC (`.nc`). Entry: `src/main.nc`.
+- `glassbox` `1.0.0`: single-binary AI agent & MCP capability firewall with honey deception.
+- `mycelium` `0.1.0`: zero-trust capability-market AI agent swarm with linear `TaskToken` handoffs.
+- `shoal` `0.3.0` (legacy `0.2.0` retained), deterministic linear/XOR/edge MLP models, training, and ML-DSA-65 checkpoint signing helpers.
+- `sonar` `0.3.0` (legacy `0.2.0` retained), PQC-sealed Swimmer dialect: pulse encoding/decoding, the acoustic ratchet, and X-Wing/ML-DSA-65 channels.
+- `strata` `0.7.0` (`0.4.0` retained), zero-panic, capability-bounded, linear-transaction multi-model database engine (KV/TTL + JSON Tables + Vector Search + MVCC Time-Travel + BLAKE2b Merkle WAL + HTTP/1.1 Server) in pure NC (`.nc`). Entry: `src/main.nc`.
+- `terrarium` `0.1.0`: living ecosystem & micro-economy arena with compile-time linear energy conservation.
+- `veil` `0.1.0`: zero-oracle secrets & lease broker with `secret[str]` zeroization.
 
-### Core Stable Packages (`nomancry-inprod/nc` — 32 packages / 32 records, `0.1.0`, `schema = 2`, ML-DSA-65 signed)
+### Core Stable Packages (`nomancry-inprod/nomancry`, 32 packages / 32 records, `0.1.0`, `schema = 2`, ML-DSA-65 signed)
 
 - **HTTP & Web (7)**: `http_client`, `http_router`, `http_guard`, `http_problem`, `rate_limit`, `health_probe`, `url_query`
 - **Auth & Security (3)**: `jwt_policy`, `auth_claims`, `isurus_oauth2_oidc`
