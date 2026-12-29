@@ -1,7 +1,7 @@
 schema = 2
 name = "jsonrpc"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/jsonrpc/lib.isr"
 checksum = "sha256:b46df9b015085e9e02d8dcdc0702f8f02ce2e620a70033a8cd1f5d02c538029c"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:b46df9b015085e9e02d8dcdc0702f8f02ce2e620a70033a8cd1f5d02c538029c"
 

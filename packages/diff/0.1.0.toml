@@ -1,7 +1,7 @@
 schema = 2
 name = "diff"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/diff/lib.isr"
 checksum = "sha256:a88bf740611b651c58c20177c842ef40e32c382e2a5f0694b213c02b8580b5ab"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:a88bf740611b651c58c20177c842ef40e32c382e2a5f0694b213c02b8580b5ab"
 

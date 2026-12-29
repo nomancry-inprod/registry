@@ -1,7 +1,7 @@
 schema = 2
 name = "db_pool"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/db_pool/lib.isr"
 checksum = "sha256:17e79a009f8eac83453e2968099d04b48a7cc15eb19bdfb3e7e3027d5b6e8b8c"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:17e79a009f8eac83453e2968099d04b48a7cc15eb19bdfb3e7e3027d5b6e8b8c"
 

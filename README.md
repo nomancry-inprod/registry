@@ -112,9 +112,9 @@ For offline development, fixtures, and CI, a registry can also be a local direct
 ### Core Stable Packages (`nomancry-inprod/nomancry`, 32 packages / 32 records, `0.1.0`, `schema = 2`, ML-DSA-65 signed)
 
 - **HTTP & Web (7)**: `http_client`, `http_router`, `http_guard`, `http_problem`, `rate_limit`, `health_probe`, `url_query`
-- **Auth & Security (3)**: `jwt_policy`, `auth_claims`, `nc_oauth2_oidc`
+- **Auth & Security (3)**: `jwt_policy`, `auth_claims`, `isurus_oauth2_oidc`
 - **CLI & Config (3)**: `cli_args`, `env_config`, `feature_flags`
-- **SQL & Database (7)**: `sql_builder` (Postgres + SQLite), `sql_guard`, `db_pool`, `db_tx`, `db_migrate`, `nc_sql_query`, `nc_sql_migrate`
-- **Observability & Logging (4)**: `structured_log`, `otel_trace`, `obs_log`, `nc_otel_otlp`
-- **Resilience & Protocols (5)**: `circuit_breaker`, `retry_budget`, `jsonrpc`, `nc_grpc`, `nc_protobuf`
+- **SQL & Database (7)**: `sql_builder` (Postgres + SQLite), `sql_guard`, `db_pool`, `db_tx`, `db_migrate`, `isurus_sql_query`, `isurus_sql_migrate`
+- **Observability & Logging (4)**: `structured_log`, `otel_trace`, `obs_log`, `isurus_otel_otlp`
+- **Resilience & Protocols (5)**: `circuit_breaker`, `retry_budget`, `jsonrpc`, `isurus_grpc`, `isurus_protobuf`
 - **Formats & Tools (3)**: `yaml`, `md`, `diff`

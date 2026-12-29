@@ -1,7 +1,7 @@
 schema = 2
 name = "obs_log"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/obs_log/lib.isr"
 checksum = "sha256:fac804249c430b0f6bf46be86e0111854c9bc28aa0742626d9d411748ce2941f"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:fac804249c430b0f6bf46be86e0111854c9bc28aa0742626d9d411748ce2941f"
 

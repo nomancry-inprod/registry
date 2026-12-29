@@ -1,7 +1,7 @@
 schema = 2
 name = "circuit_breaker"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/circuit_breaker/lib.isr"
 checksum = "sha256:d6a8a324af1e876462b14f5e1f4c006c606cf52fe3ed621028fa6598139b28cf"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:d6a8a324af1e876462b14f5e1f4c006c606cf52fe3ed621028fa6598139b28cf"
 

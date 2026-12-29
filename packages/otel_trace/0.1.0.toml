@@ -1,7 +1,7 @@
 schema = 2
 name = "otel_trace"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/otel_trace/lib.isr"
 checksum = "sha256:564f1cb09e6d0a8547e18b40d9d8d65a4ceb2a134196b54b0ded2f3c22c6918e"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "nc-3.3.1"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+builder = "isurus-3.3.1"
+git = "https://github.com/benthica/isurus.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:564f1cb09e6d0a8547e18b40d9d8d65a4ceb2a134196b54b0ded2f3c22c6918e"
 

@@ -1,18 +1,18 @@
 schema = 2
-name = "nc_otel_otlp"
+name = "isurus_otel_otlp"
 version = "0.1.0"
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-entry = "packages/nc_otel_otlp/lib.isr"
+entry = "packages/isurus_otel_otlp/lib.isr"
 checksum = "sha256:5ab260fad3d54249e9effccc813564d1d1ac12b3c8f2bb217b012d716fb56e8a"
 capabilities = []
 
 [dependencies]
 
 [provenance]
-git = "https://github.com/nomancry-inprod/nomancry.git"
+git = "https://github.com/benthica/isurus.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-builder = "nc-3.2.0"
+builder = "isurus-3.2.0"
 source_sha256 = "sha256:5ab260fad3d54249e9effccc813564d1d1ac12b3c8f2bb217b012d716fb56e8a"
 
 [signature]
