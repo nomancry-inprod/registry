@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.jpg" width="100%" alt="NC Registry banner">
+  <img src="assets/brand/logo-y2k.png" width="280" alt="registry logo">
 </p>
 
 # NC Package Registry
