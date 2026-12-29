@@ -95,7 +95,7 @@ Existing published records (`packages/shoal/0.2.0.toml`, `packages/sonar/0.2.0.t
 
 ### Step-by-Step Transition Checklist
 1. **Verify provenance-complete `0.3.0` releases** for `shoal` and `sonar` (published alongside legacy `0.2.0` records) with explicit capability declarations and passing formal proof/contract checks.
-2. **Publish signed records with `nc publish`** using a real maintainer `ML-DSA-65` signing key (`~/.isr/keys/mldsa65.key`), including:
+2. **Publish signed records with `nc publish`** using a real maintainer `ML-DSA-65` signing key (`~/.nc/keys/mldsa65.key`), including:
    - `capabilities = [...]` (or `[capabilities] uses = [...]` / `pure = true`), using scoped `FFI("<library>")` where applicable;
    - `proved = true` (or `[provenance]` with `proved = true`, `builder`, `reproducible`, and `source_sha256`).
 3. **Decide policy for legacy `0.2.0.toml` records:**
