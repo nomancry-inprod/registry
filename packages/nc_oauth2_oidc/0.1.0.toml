@@ -1,18 +1,18 @@
 schema = 2
-name = "isurus_oauth2_oidc"
+name = "nc_oauth2_oidc"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-entry = "packages/isurus_oauth2_oidc/lib.isr"
+entry = "packages/nc_oauth2_oidc/lib.isr"
 checksum = "sha256:021ef23db89673c73777555a8f183c3a8628f7bd9b1c87e51e20eed27018bd89"
 capabilities = []
 
 [dependencies]
 
 [provenance]
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-builder = "isurus-3.2.0"
+builder = "nc-3.2.0"
 source_sha256 = "sha256:021ef23db89673c73777555a8f183c3a8628f7bd9b1c87e51e20eed27018bd89"
 
 [signature]

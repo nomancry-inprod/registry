@@ -1,7 +1,7 @@
 schema = 2
 name = "sql_guard"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/sql_guard/lib.isr"
 checksum = "sha256:b69e8f9fe84363480821c0a204ade29ee7f3453e7be535a2e7be1df36e79f48e"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:b69e8f9fe84363480821c0a204ade29ee7f3453e7be535a2e7be1df36e79f48e"
 

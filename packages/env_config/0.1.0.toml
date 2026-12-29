@@ -1,7 +1,7 @@
 schema = 2
 name = "env_config"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/env_config/lib.isr"
 checksum = "sha256:928de39ad1c16f527692d590bfe08a3ffabdba21072b5a34e4aefd4e14e46acc"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:928de39ad1c16f527692d590bfe08a3ffabdba21072b5a34e4aefd4e14e46acc"
 

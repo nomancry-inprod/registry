@@ -1,18 +1,18 @@
 schema = 2
-name = "isurus_sql_migrate"
+name = "nc_sql_migrate"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-entry = "packages/isurus_sql_migrate/lib.isr"
+entry = "packages/nc_sql_migrate/lib.isr"
 checksum = "sha256:7dafa1364e5bdf16c8029027d325c8f52920c5cd9b4ada9a7b0ffc55cfc2e9e2"
 capabilities = []
 
 [dependencies]
 
 [provenance]
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-builder = "isurus-3.2.0"
+builder = "nc-3.2.0"
 source_sha256 = "sha256:7dafa1364e5bdf16c8029027d325c8f52920c5cd9b4ada9a7b0ffc55cfc2e9e2"
 
 [signature]

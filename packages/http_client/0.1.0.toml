@@ -1,7 +1,7 @@
 schema = 2
 name = "http_client"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/http_client/lib.isr"
 checksum = "sha256:550557a3959e0866d29990da0616b21990873e93db6f28f8b8c0761d679f0c0c"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:550557a3959e0866d29990da0616b21990873e93db6f28f8b8c0761d679f0c0c"
 

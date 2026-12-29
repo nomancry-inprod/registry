@@ -1,7 +1,7 @@
 schema = 2
 name = "http_problem"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/http_problem/lib.isr"
 checksum = "sha256:9d5d1163f3dd872a9e96f89ecaedce18ead869781f5893267a1495f955fc00be"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:9d5d1163f3dd872a9e96f89ecaedce18ead869781f5893267a1495f955fc00be"
 

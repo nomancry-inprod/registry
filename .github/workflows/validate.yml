@@ -58,4 +58,4 @@ jobs:
         with:
           version: latest
       - name: Verify ML-DSA-65 signatures and pinned source checksums
-        run: isurus registry verify --registry . --require-signature --check-sources
+        run: nc registry verify --registry . --require-signature --check-sources

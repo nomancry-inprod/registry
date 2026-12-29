@@ -1,18 +1,18 @@
 schema = 2
-name = "isurus_grpc"
+name = "nc_grpc"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-entry = "packages/isurus_grpc/lib.isr"
+entry = "packages/nc_grpc/lib.isr"
 checksum = "sha256:9d26edfc7acb6be8eaaaa3f739af3ceb24fe244f309070b82166ab5cd5fad4a5"
 capabilities = []
 
 [dependencies]
 
 [provenance]
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-builder = "isurus-3.2.0"
+builder = "nc-3.2.0"
 source_sha256 = "sha256:9d26edfc7acb6be8eaaaa3f739af3ceb24fe244f309070b82166ab5cd5fad4a5"
 
 [signature]

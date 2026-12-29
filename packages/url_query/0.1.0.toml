@@ -1,7 +1,7 @@
 schema = 2
 name = "url_query"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/url_query/lib.isr"
 checksum = "sha256:6c48f0401ab98ce591c210c73779a99f2652caab4a16d350284c36bc0ed8122f"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:6c48f0401ab98ce591c210c73779a99f2652caab4a16d350284c36bc0ed8122f"
 

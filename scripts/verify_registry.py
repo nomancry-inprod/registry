@@ -45,7 +45,7 @@ HEX_RE = re.compile(r"^[0-9a-f]+$")
 MLDSA65_PK_HEX_LEN = 1952 * 2  # 3904
 MLDSA65_SIG_HEX_LEN = 3309 * 2  # 6618
 
-# Known capability taxonomy aligned with isurus/src/audit.rs and checker.rs
+# Known capability taxonomy aligned with nc/src/audit.rs and checker.rs
 KNOWN_BASE_CAPS = {"IO", "FS", "Net", "Env", "Clock", "Rand", "FFI", "Spawn", "Unsafe", "Crypto"}
 PRIVILEGED_CAPS = {"IO", "FS", "Net", "FFI"}
 SCOPED_CAP_RE = re.compile(r'^([A-Za-z][A-Za-z0-9_]*)\("([^"]+)"\)$')
@@ -548,7 +548,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
 
 
 def _is_rich_stdout() -> bool:
-    mode = os.environ.get("ISURUS_DISPLAY", "").strip().lower()
+    mode = os.environ.get("NC_DISPLAY", "").strip().lower()
     if mode == "rich":
         return True
     if mode == "plain":
@@ -589,13 +589,13 @@ def _paint(tone: str, text: str, use_color: bool, theme: str) -> str:
 
 def render_rich_audit(registry_root: Path, mode: str, reports: list, error_count: int, warn_count: int) -> str:
     use_color = not bool(os.environ.get("NO_COLOR"))
-    theme = os.environ.get("ISURUS_THEME", "ocean").strip().lower()
-    use_unicode = not bool(os.environ.get("ISURUS_ASCII"))
+    theme = os.environ.get("NC_THEME", "ocean").strip().lower()
+    use_unicode = not bool(os.environ.get("NC_ASCII"))
     rule = ("─" if use_unicode else "-") * 72
     fill_ch, empty_ch = ("█", "░") if use_unicode else ("#", "-")
 
     lines = [
-        f"{_paint('brand', 'Isurus Registry Audit', use_color, theme)} "
+        f"{_paint('brand', 'Nomancry Registry Audit', use_color, theme)} "
         f"{_paint('muted', f'(mode={mode}, packages={len(reports)})', use_color, theme)}",
         _paint("muted", rule, use_color, theme),
         f"  {_paint('muted', 'STATUS'.ljust(10), use_color, theme)}  "

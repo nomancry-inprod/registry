@@ -1,7 +1,7 @@
 schema = 2
 name = "structured_log"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/structured_log/lib.isr"
 checksum = "sha256:7e3656c05a7da7f07c9f6adee0b30228ad56421ee44a4c3470e671cf289e2871"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:7e3656c05a7da7f07c9f6adee0b30228ad56421ee44a4c3470e671cf289e2871"
 

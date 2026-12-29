@@ -1,7 +1,7 @@
 schema = 2
 name = "http_router"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/http_router/lib.isr"
 checksum = "sha256:58d1f1a3a107c50ea49615e592ca04e108b9f109d420077b9f339cd29d2617d0"
@@ -10,8 +10,8 @@ capabilities = ["Deception.Tarpit"]
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:58d1f1a3a107c50ea49615e592ca04e108b9f109d420077b9f339cd29d2617d0"
 

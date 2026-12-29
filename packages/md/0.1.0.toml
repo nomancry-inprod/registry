@@ -1,7 +1,7 @@
 schema = 2
 name = "md"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/md/lib.isr"
 checksum = "sha256:8e686704ec744bd9babd85de2915eb18999ccfd41a1264be73851c8a4d219c95"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:8e686704ec744bd9babd85de2915eb18999ccfd41a1264be73851c8a4d219c95"
 

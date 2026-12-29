@@ -1,7 +1,7 @@
 schema = 2
 name = "yaml"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/yaml/lib.isr"
 checksum = "sha256:60bd4917cfff923bcd556cf563ef04a9a50d55e221c779194ef8de8a1bfc6214"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:60bd4917cfff923bcd556cf563ef04a9a50d55e221c779194ef8de8a1bfc6214"
 

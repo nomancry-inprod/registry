@@ -1,7 +1,7 @@
 schema = 2
 name = "feature_flags"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 entry = "packages/feature_flags/lib.isr"
 checksum = "sha256:2efbead513adb86a75100aedeb35dd7a00a21b68e95b3aadc2a92ab07e083e72"
@@ -10,8 +10,8 @@ capabilities = []
 [dependencies]
 
 [provenance]
-builder = "isurus-3.3.1"
-git = "https://github.com/benthica/isurus.git"
+builder = "nc-3.3.1"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "be380d6803b870761d049cab9d0a38d457cd2b8a"
 source_sha256 = "sha256:2efbead513adb86a75100aedeb35dd7a00a21b68e95b3aadc2a92ab07e083e72"
 

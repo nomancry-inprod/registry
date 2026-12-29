@@ -1,18 +1,18 @@
 schema = 2
-name = "isurus_sql_query"
+name = "nc_sql_query"
 version = "0.1.0"
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-entry = "packages/isurus_sql_query/lib.isr"
+entry = "packages/nc_sql_query/lib.isr"
 checksum = "sha256:b8392bcb6cf0ed3d5c340a5f170523b1f82b3d61a878c139c9afa47e755667d2"
 capabilities = []
 
 [dependencies]
 
 [provenance]
-git = "https://github.com/benthica/isurus.git"
+git = "https://github.com/nomancry-inprod/nomancry.git"
 rev = "bcda32b742d16417f58e10fc6e963f60b9c35e16"
-builder = "isurus-3.2.0"
+builder = "nc-3.2.0"
 source_sha256 = "sha256:b8392bcb6cf0ed3d5c340a5f170523b1f82b3d61a878c139c9afa47e755667d2"
 
 [signature]
