@@ -1,0 +1,41 @@
+# Legacy immutable registry records exempted from signature/source-tree verification.
+#
+# These records were published before the current whole-tree checksum and
+# signing conventions. They MUST NOT be edited (immutability); this exact
+# SHA-256 allowlist keeps historical records verifiable while all other
+# records are checked strictly. Format: <sha256 of LF-normalized bytes>  <path>
+
+e3f82784ed2a900e1b8388524d33d3ea3a5fe9f13f63da220bcb74896ef998ab  packages/auth_claims/0.1.0.toml
+cbc88265723966b0013fca51fe12cfd79b00423608c158f3ee0d5c1579f3f85b  packages/circuit_breaker/0.1.0.toml
+d3a930c385ce804f1606569c06a3f83f10e8712c5d6c92905dee5425405f9548  packages/cli_args/0.1.0.toml
+a6b573b3c4a3d8616fe4cbf950c0462c74f36cec9bf09c2e6d258c4aef0124fa  packages/db_migrate/0.1.0.toml
+55ff5f546217a07cfabaccae9cf76596760fbba16fd3017a4e5294553152f45c  packages/db_pool/0.1.0.toml
+c145563b865799d48604f8deeaa0593d5340ece2fd88958ea59b615d20eee10b  packages/db_tx/0.1.0.toml
+406bd673683773bb1fa3103dbadf2a85644f6725a30368550e97eec7e0c04f8e  packages/diff/0.1.0.toml
+44f4d32a7f4e73ed9cb0cb7dfd331379720becea56adccf4d6d22c10e6a6e7c6  packages/env_config/0.1.0.toml
+488d0839fd044db0d84499c17f077e9dc6fcd7c18f501afcae5933687dfda5a3  packages/feature_flags/0.1.0.toml
+91acfbc0fc98c1b54d6f5848566b9f46e41c5ef21a09351486978613fd2ac627  packages/health_probe/0.1.0.toml
+ab54fbb2ef45e67a4dde9046993cfaae55c317a4ccbec6d266eab772e3a010d0  packages/http_client/0.1.0.toml
+9ad67696b2e0be436d62c5ca9e5c4d0e5932a98ecf3d70ec28941222b286d3c5  packages/http_guard/0.1.0.toml
+cf7a31f037bd430ab614f5dce3efe3600489d99e8d93eef424918ba36e89fad9  packages/http_problem/0.1.0.toml
+ffa770961319800b25aaf2c9e62f1bb01728a657d5a790d6a92bdcf1988398f2  packages/http_router/0.1.0.toml
+b9ce0911de25e9091a6eedc2ee2386e09e09894222d062be4b8b3196f4b49b65  packages/isurus_grpc/0.1.0.toml
+b7ad244782070cd91700c368bb027c7632bb32d4a94815792c6fda27ea5178e3  packages/isurus_oauth2_oidc/0.1.0.toml
+e36debc1e6d6205566a4dd1f6dbf44317bb26532852eab2709daaa6c78c3022d  packages/isurus_otel_otlp/0.1.0.toml
+b8fd4eb393c17a4351d1e1e06f009b509dd797eacc5af144cde756bdf105756a  packages/isurus_protobuf/0.1.0.toml
+6f6833ec84a4422548b91d3e8c5d287a94a7b7e6337e1a8d6f8a5580e185c92a  packages/isurus_sql_migrate/0.1.0.toml
+4d8b5520840c3695fee83ed82c7e6abd46092638bd1f7c8c625c8df2dbb14384  packages/isurus_sql_query/0.1.0.toml
+d7182efadca296d39270d79132bd4ae353b186535b98c421e4ff5a324aefceae  packages/jsonrpc/0.1.0.toml
+a8ae79bccbfe0e471a2c562dd87754f347db026c0c2ffe4e940227fae1e955f5  packages/jwt_policy/0.1.0.toml
+03949e72b2fd5b9e18bc916c4b5791f03204d435dbcd91d126f86e74d14197e6  packages/md/0.1.0.toml
+27a38c538071a0ce0c48f2e393366837bb6fcaa175c70bf7b8bba140afc19148  packages/obs_log/0.1.0.toml
+7edf93309baf4db8fb25ca2ff6e903dc3d6d0b6f5c4b73daf1b096fe45c87da6  packages/otel_trace/0.1.0.toml
+d7e5cb0c2a97afcbaa1fc62b7632c189d1d625eba1d4fe7391871d7a6c2a7fa9  packages/rate_limit/0.1.0.toml
+498c0c5633e54bcf9cac2a99d2572b371db55f4163d5e8ec4fc38d66fcbbe3c2  packages/retry_budget/0.1.0.toml
+0f8159b8c4e3e28de6546d9b81626143dcf11b78336f145aed6985bd3264d3b5  packages/shoal/0.2.0.toml
+ae6aa30dd0903e1d9b77d6d782fdc67a8383a457ecfe2c6f239cf5cd18f39c60  packages/sonar/0.2.0.toml
+3862dd4a19caa7d3ed05215925ac13688483f64059f8c38c1224e5baf6ff4ec1  packages/sql_builder/0.1.0.toml
+81cc1e9dfccb8c74ca020756ce0110bb87ac7ae6530e95910e406da67c953728  packages/sql_guard/0.1.0.toml
+7ff03d9c7aa49e29109b4ea2bf483cfd145887275bd9ca9b2c884eeebff36930  packages/structured_log/0.1.0.toml
+50f3fbe07f2107db67c33b8fe3620cecfcbe1624ddd7a6640750825a5ae123b1  packages/url_query/0.1.0.toml
+7ba97d8ecd30b46e4ef35ecb7191ca62ae2705593b067d03cb88758e81b0597b  packages/yaml/0.1.0.toml

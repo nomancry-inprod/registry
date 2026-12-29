@@ -49,7 +49,7 @@ python3 scripts/verify_registry.py --registry . --warn-missing-provenance
 python3 scripts/verify_registry.py --registry . --strict
 
 # 4. Full cryptographic ML-DSA-65 signature & pinned source-tree verification (requires nc CLI)
-nc registry verify --registry . --require-signature --check-sources
+nc registry verify --registry . --require-signature --check-sources --legacy-allowlist legacy-records.txt
 ```
 
 ## 4. Versioning Rule (`MAJOR.FEATURE.HOTFIX`)

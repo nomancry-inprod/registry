@@ -81,8 +81,10 @@ CI validates immutability, schema, name/version consistency, 40-hex `rev`, capab
 ```sh
 python3 -m unittest discover -s tests -v
 python3 scripts/verify_registry.py --registry . --warn-missing-provenance
-nc registry verify --registry . --require-signature --check-sources
+nc registry verify --registry . --require-signature --check-sources --legacy-allowlist legacy-records.txt
 ```
+
+`legacy-records.txt` is an exact SHA-256 allowlist of immutable historical records that predate the current checksum/signing conventions. Editing any allowlisted record invalidates the exemption and fails verification; all other records are verified strictly.
 
 See [`PROVENANCE.md`](PROVENANCE.md) for the full zero-supply-chain-attack policy and strict-mode transition checklist.
 

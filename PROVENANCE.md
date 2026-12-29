@@ -80,7 +80,7 @@ Revocation never edits `<version>.toml`. Instead, publish a signed sibling file 
 2. **Zero-dependency validator** (`scripts/verify_registry.py`): Runs in seconds on Python 3.11+ before compiling Rust toolchains.
    - **Transition mode** (`--warn-missing-provenance`): Hard-fails on invalid layout, SemVer, git URL, commit SHA, entry path, checksum, dependencies, and ML-DSA-65 signature formatting; warns on legacy `schema = 2` records (`shoal/0.2.0.toml`, `sonar/0.2.0.toml`) that predate `capabilities` / `proved`.
    - **Strict mode** (`--strict`, or default with no flag): Hard-fails if `capabilities`/`uses` or `proved = true` is missing.
-3. **Cryptographic & tree verification** (`verify-records` job): Builds `nomancry-inprod/nomancry` (`--locked`) and runs `nc registry verify --registry . --require-signature --check-sources`.
+3. **Cryptographic & tree verification** (`verify-records` job): Builds `nomancry-inprod/nomancry` (`--locked`) and runs `nc registry verify --registry . --require-signature --check-sources --legacy-allowlist legacy-records.txt`. The allowlist pins exact SHA-256 digests of the 34 immutable legacy records published before the current whole-tree checksum/signing conventions; any byte change to an allowlisted record removes its exemption and fails verification, and every other record is checked strictly.
 
 ---
 
@@ -106,5 +106,5 @@ Existing published records (`packages/shoal/0.2.0.toml`, `packages/sonar/0.2.0.t
 5. **Run full verification before flipping the default gate:**
    - `python3 -m unittest discover -s tests -v`
    - `python3 scripts/verify_registry.py --registry . --strict`
-   - `nc registry verify --registry . --require-signature --check-sources`
+   - `nc registry verify --registry . --require-signature --check-sources --legacy-allowlist legacy-records.txt`
 
