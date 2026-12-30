@@ -1,0 +1,14 @@
+# Nomancry Package Registry (`nomancry-inprod/registry`)
+
+> Central, immutable, ML-DSA-65 signed Git package index for the Nomancry (`nc`) ecosystem (52 signed immutable records across 41 packages). Stores index records only; source trees remain in their own Git repositories.
+
+## Primary Links
+- [README](README.md): Schema reference, verification commands, and package index overview
+- [Provenance Policy](PROVENANCE.md): Supply-chain security and strict-mode transition rules
+- [Domain Glossary](GLOSSARY.md): Pure domain terminology (Index Record, Yank Record, ML-DSA-65, Source Pinning)
+- [Architecture Decisions](docs/decisions/): Accepted ADRs for registry invariants
+- [Agent Guide](AGENTS.md): Non-negotiable immutability rules and local verification commands
+
+## Verification Tools
+- [Policy Validator](scripts/verify_registry.py): Zero-dependency Python 3.11+ policy and provenance validator
+- [Validator Tests](tests/test_verify_registry.py): Stdlib `unittest` suite

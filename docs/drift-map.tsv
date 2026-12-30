@@ -1,0 +1,5 @@
+# Code-to-Doc Drift Map (code_path<TAB>doc_path)
+# Checked via nomancry-inprod/.github/scripts/check-doc-drift.sh
+scripts/verify_registry.py	PROVENANCE.md
+scripts/verify_registry.py	README.md
+scripts/verify_registry.py	GLOSSARY.md
