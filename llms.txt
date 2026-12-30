@@ -1,6 +1,6 @@
 # Nomancry Package Registry (`nomancry-inprod/registry`)
 
-> Central, immutable, ML-DSA-65 signed Git package index for the Nomancry (`nc`) ecosystem (52 signed immutable records across 41 packages). Stores index records only; source trees remain in their own Git repositories.
+> Central, immutable, ML-DSA-65 signed Git package index for the Nomancry (`nc`) ecosystem (58 signed immutable records across 47 packages). Stores index records only; source trees remain in their own Git repositories.
 
 ## Primary Links
 - [README](README.md): Schema reference, verification commands, and package index overview
