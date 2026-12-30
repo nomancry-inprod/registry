@@ -101,7 +101,16 @@ See [`PROVENANCE.md`](PROVENANCE.md) for the full zero-supply-chain-attack polic
 
 For offline development, fixtures, and CI, a registry can also be a local directory containing the same `packages/<name>/<version>.toml` tree. A dependency may point at a local directory registry explicitly, or tools may be configured to use one as the active registry via `NC_REGISTRY`. Resolution, fetch, and offline `nc fetch`/`nc lock --check` verify every tree against both the index record checksum and the lockfile checksum before acceptance.
 
-## Packages (41 distinct packages / 52 immutable records)
+## Packages (47 distinct packages / 58 immutable records)
+
+### Reference Infrastructure Stack (`nomancry-inprod/ncp-*`, 6 packages / 6 records, `schema = 2`, ML-DSA-65 signed)
+
+- `ncp-db` `0.9.0`: pure-NC multi-model database engine with native PostgreSQL v3 wire protocol, SQL transactions/JOIN/GROUP BY, and `nc_reflex` Bloom filter. Entry: `src/main.nc`.
+- `ncp-broker` `1.0.0`: pure-NC durable message broker, job queue, pub/sub streams, consumer groups, cron scheduler, and `nc_reflex` adaptive routing. Entry: `src/main.nc`.
+- `ncp-vault` `0.2.0`: pure-NC secrets & lease vault daemon with atomic `/compact` and ML-DSA-65/PQC primitives. Entry: `src/main.nc`.
+- `ncp-gateway` `0.2.0`: pure-NC reverse proxy & capability-bounded API gateway daemon. Entry: `src/main.nc`.
+- `ncp-metrics` `0.2.0`: pure-NC metrics ingestion, Prometheus scrape, and observability daemon. Entry: `src/main.nc`.
+- `ncp-storage` `0.2.0`: pure-NC object/blob storage daemon with atomic `/compact` and content verification. Entry: `src/main.nc`.
 
 ### Ecosystem & Application Packages (`nomancry-inprod/*`, 9 packages / 13 records)
 
