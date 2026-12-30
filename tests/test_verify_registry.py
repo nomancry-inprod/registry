@@ -33,7 +33,7 @@ def write_manifest(
     name: str,
     version: str,
     extra_body: str = "",
-    git: str = "https://github.com/benthica/example.git",
+    git: str = "https://github.com/nomancry-inprod/example.git",
 ) -> Path:
     pkg_dir = root / "packages" / name
     pkg_dir.mkdir(parents=True, exist_ok=True)
@@ -44,7 +44,7 @@ def write_manifest(
         f'version = "{version}"\n'
         f'git = "{git}"\n'
         f'rev = "{DUMMY_REV}"\n'
-        f'entry = "src/main.isr"\n'
+        f'entry = "src/main.nc"\n'
         f'checksum = "{DUMMY_SHA256}"\n'
         f"{extra_body}"
         f"\n[dependencies]\n"

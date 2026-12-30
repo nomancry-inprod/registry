@@ -20,13 +20,13 @@ Instructions for AI coding agents and automated contributors working in this rep
   - `entry`: safe relative path (no leading `/`, no `\`, no `:`, no `..`).
   - `checksum`: `sha256:<64 lowercase hex>` covering the deterministic source tree (excluding `.git` and symlinks).
 - **Explicit capability surface:** Declare `capabilities` / `[capabilities] uses` (or `pure = true` / `[]`). Bare/unscoped `FFI` is forbidden, use scoped `FFI("<library>")`.
-- **Current inventory (baseline at `284c2b9`):** 41 distinct packages / 50 immutable `.toml` records.
+- **Current inventory (baseline at `284c2b9`):** 41 distinct packages / 52 immutable `.toml` records.
 
 ## 2. Repository Map
 
 | Path | Purpose |
 | --- | --- |
-| `packages/<name>/<version>.toml` | Immutable, ML-DSA-65 signed package index records (41 packages, 50 records) |
+| `packages/<name>/<version>.toml` | Immutable, ML-DSA-65 signed package index records (41 packages, 52 records) |
 | `scripts/verify_registry.py` | Zero-dependency Python 3.11+ policy & provenance validator (`--warn-missing-provenance` / `--strict` / `--json`) |
 | `tests/test_verify_registry.py` | Stdlib `unittest` suite for `scripts/verify_registry.py` |
 | `.github/workflows/validate.yml` | CI pipeline: immutability gate, Python policy audit, unit tests, and `nc` cryptographic/source verification |

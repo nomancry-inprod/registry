@@ -1,4 +1,4 @@
-# Zero-Supply-Chain-Attack Registry Policy (`benthica/registry`)
+# Zero-Supply-Chain-Attack Registry Policy (`nomancry-inprod/registry`)
 
 **Status:** Track 2 Ecosystem & Tooling Policy (v1.0)
 **Scope:** All index records under `packages/<name>/<version>.toml` and revocation records under `packages/<name>/<version>.yank`.
@@ -10,7 +10,7 @@
 1. **Immutability:** Published `<name>/<version>.toml` records MUST never be modified, renamed, or deleted. Any bug fix, security patch, or metadata upgrade ships as a new SemVer version.
 2. **Cryptographic Provenance (Post-Quantum):** Every new record MUST use `schema = 2` (or later) and carry a valid `ML-DSA-65` (FIPS 204) signature over the exact UTF-8 bytes preceding the `[signature]` line.
 3. **Exact Source Pinning:** Records never host mutable tarballs or branch names. Every package pins:
-   - An HTTPS Git URL from an allowlisted organization (default: `https://github.com/benthica/<repo>.git`; external organizations require explicit maintainer allowlisting via `--allow-org`).
+   - An HTTPS Git URL from an allowlisted organization (default: `https://github.com/nomancry-inprod/<repo>.git`; external organizations require explicit maintainer allowlisting via `--allow-org`).
    - A full 40-character lowercase hexadecimal commit SHA (`rev`).
    - A deterministic source-tree digest (`checksum = "sha256:<64 lowercase hex>"`), excluding `.git` and symlinks.
    - A safe relative entry path (`entry`) that cannot escape the package root.
@@ -28,7 +28,7 @@ Existing `schema = 2` fields remain required and unchanged:
 | `schema` | Integer `2` |
 | `name` | Must match directory `<name>` and match `^[A-Za-z0-9_-]+$` |
 | `version` | Exact SemVer 2.0.0 matching `<version>.toml` |
-| `git` | `https://github.com/benthica/<repo>.git` (or allowlisted org) |
+| `git` | `https://github.com/nomancry-inprod/<repo>.git` (or allowlisted org) |
 | `rev` | Full 40-char lowercase hex commit SHA |
 | `entry` | Safe relative path (no leading `/`, no `\`, no `:`, no `..`) |
 | `checksum` | `sha256:<64 lowercase hex>` |
