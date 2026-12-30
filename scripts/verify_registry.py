@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Zero-dependency strict validator for benthica/registry (Python 3.11+).
+"""Zero-dependency strict validator for nomancry-inprod/registry (Python 3.11+).
 
 Audits every packages/<name>/<version>.toml manifest for:
   - Directory/file layout consistency & valid package name
   - Valid SemVer 2.0.0 version matching filename
-  - Pinned benthica (or allowlisted) HTTPS git URL & 40-char lowercase hex commit rev
+  - Pinned nomancry-inprod (or allowlisted) HTTPS git URL & 40-char lowercase hex commit rev
   - Safe relative entry path (no absolute paths, backslashes, colons, or '..')
   - SHA-256 content checksum format: sha256:<64 lowercase hex>
   - Schema version (schema = 2 required) & ML-DSA-65 signature field format
@@ -509,7 +509,7 @@ def validate_manifest(
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Strict zero-dependency validator for benthica/registry manifests."
+        description="Strict zero-dependency validator for nomancry-inprod/registry manifests."
     )
     parser.add_argument(
         "--registry",
@@ -520,7 +520,7 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
         "--allow-org",
         action="append",
         default=[],
-        help="Additional allowed GitHub org (repeatable; default allowlist: benthica)",
+        help="Additional allowed GitHub org (repeatable; default allowlist: nomancry-inprod, benthica)",
     )
     parser.add_argument(
         "--allow-any-https",

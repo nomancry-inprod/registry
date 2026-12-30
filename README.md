@@ -101,12 +101,12 @@ See [`PROVENANCE.md`](PROVENANCE.md) for the full zero-supply-chain-attack polic
 
 For offline development, fixtures, and CI, a registry can also be a local directory containing the same `packages/<name>/<version>.toml` tree. A dependency may point at a local directory registry explicitly, or tools may be configured to use one as the active registry via `NC_REGISTRY`. Resolution, fetch, and offline `nc fetch`/`nc lock --check` verify every tree against both the index record checksum and the lockfile checksum before acceptance.
 
-## Packages (41 distinct packages / 50 immutable records)
+## Packages (41 distinct packages / 52 immutable records)
 
 ### Ecosystem & Application Packages (`nomancry-inprod/*`, 9 packages / 13 records)
 
 - `amber` `0.2.0`: deterministic time-travel replay & tamper-evident BLAKE2b-256 / ML-DSA-65 audit ledger engine.
-- `conduit` `0.3.0` (`0.2.0` retained), zero-panic, capability-bounded, linear-lease durable message broker, job queue & cron scheduler (Work Queues + DLQ + Pub/Sub Streams + Consumer Groups + Cron + BLAKE2b Merkle WAL + HTTP/1.1 Server + Prometheus `/metrics`) in pure NC (`.nc`). Entry: `src/main.nc`.
+- `conduit` `1.0.0` (`0.2.0`–`0.9.0` retained), zero-panic, capability-bounded, linear-lease durable message broker, job queue & cron scheduler (Work Queues + DLQ + Pub/Sub Streams + Consumer Groups + Cron + BLAKE2b Merkle WAL + HTTP/1.1 Server + Prometheus `/metrics`) in pure NC (`.nc`). Entry: `src/main.nc`.
 - `glassbox` `1.0.0`: single-binary AI agent & MCP capability firewall with honey deception.
 - `mycelium` `0.1.0`: zero-trust capability-market AI agent swarm with linear `TaskToken` handoffs.
 - `shoal` `0.3.0` (legacy `0.2.0` retained), deterministic linear/XOR/edge MLP models, training, and ML-DSA-65 checkpoint signing helpers.
