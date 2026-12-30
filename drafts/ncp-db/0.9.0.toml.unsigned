@@ -1,0 +1,19 @@
+# DRAFT — NOT a published record. Do not move into packages/ until:
+#   1. checksum is computed by `nc` over the deterministic source tree of `rev`
+#   2. a maintainer signs the record with ML-DSA-65 and appends [signature] last
+#   3. the source commit below is pushed to nomancry-inprod/ncp-db
+# Published records under packages/ are immutable; this draft is for review only.
+schema = 2
+name = "ncp-db"
+version = "0.9.0"
+git = "https://github.com/nomancry-inprod/ncp-db.git"
+rev = "4dd8f5f1957b5ddac1ba78bfad9f4d759e778c37"
+entry = "src/main.nc"
+checksum = "sha256:PENDING-compute-with-nc"
+capabilities = ["CLI", "Clock", "FS.Read", "FS.Write", "IO", "Net.Listen"]
+
+[dependencies]
+
+[provenance]
+git = "https://github.com/nomancry-inprod/ncp-db.git"
+rev = "4dd8f5f1957b5ddac1ba78bfad9f4d759e778c37"
